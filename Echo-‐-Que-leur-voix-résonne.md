@@ -1,5 +1,3 @@
-# Echo - Leur voix résonne
-
 ## Présentation
 
 **Echo** est né d’un constat simple mais alarmant : les adolescents, de plus en plus exposés au harcèlement — qu’il soit scolaire, social ou numérique —, ne disposent aujourd’hui d’aucun outil réellement sûr, neutre et autonome pour documenter les faits et préserver leurs droits. Les solutions existantes sont très souvent proposées in-app, ou complexes à accéder. On pense notamment aux outils tels que les surveillances Instagram, Snapchat, ou encore des instances officielles (Pharos). 
